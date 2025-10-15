@@ -1,0 +1,7 @@
+# Ignore virtual environment
+venv*/
+# Ignore generated data
+data/*.csv
+# Ignore Python cache
+__pycache__/
+*.pyc
